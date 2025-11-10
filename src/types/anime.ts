@@ -28,6 +28,9 @@ export interface Anime {
   airing: boolean;
   duration: string;
   rating: string;
+  aired: {
+    string: string;
+  };
   score: number;
   scored_by: number;
   rank: number;

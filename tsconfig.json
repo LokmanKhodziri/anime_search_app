@@ -22,7 +22,7 @@
     },
     "include": [
         "src"
-, "tsconfig.node.json", "tsconfig.json", "tailwind.config.js", "vite.config.ts"    ],
+    ],
     "references": [
         {
             "path": "./tsconfig.node.json"
